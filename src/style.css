@@ -206,22 +206,39 @@ body {
   width: 20px;
 }
 
-.announcements{
+.announcements {
   grid-column: 2 / 3;
-  grid-row: 1 / 2;
+  grid-row: 1 / 3;
 
   padding-right: 20px;
 }
 
-.announcements-content {
-  
+.announcements-card {
+  padding: 40px;
+  background-color: white;
+  border-radius: 10px;
 }
 
-.trending{
+.announcements-content {
+  font-size: 15px;
+}
+
+.announcements-content p {
+  font-size: 13px;
+}
+
+.trending {
   grid-column: 2 / 3;
   grid-row: 2 / 3;
 
   padding-right: 20px;
+  margin-top: 50px;
+}
+
+.trending-card {
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
 }
 
 .trending-content {
