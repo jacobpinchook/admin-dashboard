@@ -176,7 +176,7 @@ body {
 }
 
 .content div{
-  padding-top: 20px;
+  padding-top: 10px;
 }
 
 .projects{
@@ -199,6 +199,10 @@ body {
   padding: 20px;
   background-color: white;
   border-radius: 10px;
+}
+
+.project-card h3 {
+  padding-top: 20px;
 }
 
 .project-actions img {
@@ -232,7 +236,7 @@ body {
   grid-row: 2 / 3;
 
   padding-right: 20px;
-  margin-top: 50px;
+  margin-top: 20px;
 }
 
 .trending-card {
@@ -241,8 +245,13 @@ body {
   border-radius: 10px;
 }
 
-.trending-content {
-  
+.trending-card img {
+  height: 80px;
+  width: 80px;
+}
+
+.trending-profile {
+  display: flex;
 }
 
 .section-header {
